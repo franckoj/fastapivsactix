@@ -1,0 +1,24 @@
+version: '3.8'
+
+services:
+  python-fastapi:
+    build: ./python-fastapi-hello
+    ports:
+      - "8000:8000"
+    container_name: python-fastapi-hello
+    restart: unless-stopped
+    networks:
+      - api-network
+
+  rust-actix:
+    build: ./rust-actix-hello
+    ports:
+      - "8080:8080"
+    container_name: rust-actix-hello
+    restart: unless-stopped
+    networks:
+      - api-network
+
+networks:
+  api-network:
+    driver: bridge

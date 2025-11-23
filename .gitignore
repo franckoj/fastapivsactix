@@ -1,0 +1,40 @@
+# Logs and temporary files
+*.log
+stats*.log
+
+# Benchmark results
+*_results.txt
+benchmark_results*.txt
+multicore_results.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+*.egg-info/
+
+# Rust
+target/
+**/*.rs.bk
+*.pdb
+
+# Docker
+.dockerignore
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test data
+post_data.json
