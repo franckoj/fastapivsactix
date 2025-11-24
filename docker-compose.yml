@@ -19,6 +19,15 @@ services:
     networks:
       - api-network
 
+  robyn:
+    build: ./robyn-hello
+    ports:
+      - "8090:8090"
+    container_name: robyn-hello
+    restart: unless-stopped
+    networks:
+      - api-network
+
 networks:
   api-network:
     driver: bridge
